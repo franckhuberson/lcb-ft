@@ -1,25 +1,8 @@
-﻿# Données volumineuses
-SAML-D.csv
-
-# Modèles et artefacts générés
+﻿SAML-D.csv
 models/
 *.pkl
 *.pt
-*.h5
-
-# Images générées (figures)
 *.png
-*.pdf
-
-# Environnements virtuels
 .venv/
-venv/
-
-# Caches Python et Jupyter
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
-
-# Système
-.DS_Store
-Thumbs.db
